@@ -1,0 +1,573 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="소스 파일">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="헤더 파일">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="소스 파일\리소스 파일">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="1. Hello World.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="2. Escape 문자.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="3. 두 수의 합 변수 선언.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="4. 월급 계산.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="5. 환율 계산 필드폭.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="6. 8진수 16진수 형식지정자.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="7. 다항식.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="8. 원 넓이 define.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="9. 자료형 크기 sizeof.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="10. 자료형 unsigned.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="11. 정수 상수.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="12. 기호상수 const.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="13. 2의 보수.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="14. 문자 상수와 문자 변수.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="15. 4T1 16진 정수.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="16. 4T2 변수의 값 교환.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="17. 4T3 평방미터.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="18. 4T4 운동에너지.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="19. 산술 연산자 .c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="20. 시분초 나머지.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="21. 거스름돈 나머지.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="22. 증감연산자.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="23. 관계연산자.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="24. 관계연산자(실수).c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="25. 논리연산자.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="26. 윤년 계산.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="27. 조건연산자.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="28. bool 자료형.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="29. 비트연산자.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="30. XOR 암호.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="31. 형변환.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="32. 결합 규칙.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="33. 온도 변환.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="34. 5T1 최대값.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="35. 5T2 조건연산자 활용.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="36. 5T3 계절 출력.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="37. 5T4 모음 자음 개수.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="38. 5T5 실수 사칙연산.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="39. 5T6 사분면 출력.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="40. 5T7.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="41. if 절대값.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="42. if-else 홀수 짝수.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="43. else if 학점 결정.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="44. else if 산술 계산기.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="45. switch 산술 계산기.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="46. 6T1 else if 가위바위보.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="47. 6T2 switch break 생략.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="48. 6T3 else if 키 나이.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="49. 6T4 else if 사분면.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="50. 6T5.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="51. 6T6.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="52. 6T7.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="53. while 구구단.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="54. while n정수합.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="55. while 성적 평균.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="56. do-while 합산.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="57. do-while up-down 게임.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="58. for 정수합.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="59. for 팩토리얼.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="60. for 사각형.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="61. for 직각삼각형.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="62. for 피타고라스.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="63. break continue 대문자 변경.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="64. for 난수 수학문제.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="65. 7T1 while for 제곱근.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="66. 7T2 for 역직각삼각.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="67. 7T3 for 숫자사각형.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="68. 7T4 for 숫자 직각삼각.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="69. 7T5 for 피라미드.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="70. 7T6 for 역피라미드.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="71. 7T7 for 모래시계.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="72. 7T8 for 입 직각삼각형.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="73. 7T9 for 입 마름모.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="74. 함수 두 수의 합.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="75. 함수 실수 입력.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="76. 함수 반X 매O.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="77. 함수 반X 매X.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="78. 함수 별 출력.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="79. 함수 max값.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="80. 함수 팩토리얼.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="81. 함수 온도변환.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="82. 함수 반O 매X.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="83. 함수 로또.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="84. 함수 floor, ceil.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="85. 함수 sin cos tan.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="86. 함수 시간 맞추기.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="87. 8T1 함수 제곱 출력.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="88. 8T2 함수 알파벳 검사.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="89.. 8T3 함수 계산.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="90. 8T4 함수 사분면.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="91. 8T5 함수 배수 출력.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="92. 8T6 함수 반올림.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="93. 8T7 함수 sin.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="94. 8T8 함수 난수 출력.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="95. 8T9 함수 주사위 게임.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="96. 8T10 함수 공학계산기.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="97. 8T11 함수 ATM.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="98. 전역변수.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="99. 지역변수.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="100. static 정적변수.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="101. static 통장.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="102. extern 전역변수.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="102. extern 전역변수1.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="102. extern 전역변수2.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="103. extern 난수생성기.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="103. extern 난수생성기1.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="104. 가변 매개변수.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="105. 재귀함수 팩토리얼.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="106. 9T1 재귀함수 숫자합.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="107. 9T2 static 계산기.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="108. 배열 선언.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="109. 배열 for 난수 채우기.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="110. 배열 for 성적 평균.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="111. 배열 초기화.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="112. 배열 sizeof.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="113. 배열 주사위.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="114. 배열 영화관.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="115. 배열과 함수.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="116. 배열 call by reference.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="117. 배열 선택정렬.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="118. 배열 로또.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="119. 배열 순차탐색.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="120. 배열 이진탐색.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="121. 2차원 배열 난수 생성.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="122. 2차원 배열 성적 계산.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="123. 2차원 배열 함수 전달.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="124. 10T1 배열 복사 출력 함수.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="125. 10T2. 2차원 배열 전체인구 합.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="126. 변수의 주소값.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="127. 포인터 선언 초기화.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="128. 포인터 대상 변경.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="129. 포인터 연산.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="130. 포인터 증감 연산자.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="131. 포인터 데이터 교환.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="132. 포인터 기울기 절편.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="133. 포인터와 배열.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="134. 포인터 배열처럼.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="135. 포인터 배열 증감.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="136. 포인터 함수.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="137. 11T1 배열 포인터상수.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="138. 11T2 2차원 배열 함수 행 열 합.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="138. 11T2 2차원 배열 행 열 합.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="139. 11T3 포인터 배열 답안.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="139. 11T3 포인터 배열.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="140. 문자열.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="141. 문자열 정적메모리 할당.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="142. 문자열 상수.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="143. 문자열 입출력 함수.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="144. 문자열 검사  함수.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="145. 문자열 복사 연결 함수.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="146. 문자열 비교 함수.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="147. 문자열 검색 함수.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="148. 문자열 토크 분리.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="149. 문자열 단답형 퀴즈.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="150. 문자 포인터 배열.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="151. 12T1 문자 찾기.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="152. 12T2.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="153. 구조체 선언 초기화.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="154. 구조체 배열.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="155. 구조체 함수 사이 거리.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="156. 구조체 안에 구조체.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="157. 구조체 포인터.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="158.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="159. 구조체 함수 인자.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="160. 구조체 반환형 함수.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="161. 공용체.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="162. 열거형.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="163.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="164. void형 포인터.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="165. 동적메모리 할당.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="166. 동적메모리 할당.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="167.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="180. 13T1 구조체 문자열 이메일.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="181. 13T2.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="182.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="183. swap.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="184. 포인터.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="185. 배열.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="186. bank.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="187. struct.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="188. Selection Sort.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="189.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+    <ClCompile Include="190.c">
+      <Filter>소스 파일</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="basic.h">
+      <Filter>헤더 파일</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

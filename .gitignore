@@ -1,0 +1,36 @@
+# Visual Studio
+.vs/
+[Bb]in/
+[Oo]bj/
+x64/
+x86/
+[Dd]ebug/
+[Rr]elease/
+ipch/
+*.user
+*.suo
+*.aps
+*.db
+*.opendb
+*.sdf
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+
+# Datasets and trained models
+*.pt
+*.pth
+*.onnx
+*.h5
+*.zip
+*.tar
+runs/
+
+# Example images and media
+OpenCV/Workspace/OpenCV/images/
+*.mp3
+*.mp4
+*.avi

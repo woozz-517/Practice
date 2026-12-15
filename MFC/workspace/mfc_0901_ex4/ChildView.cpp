@@ -1,0 +1,92 @@
+﻿
+// ChildView.cpp: CChildView 클래스의 구현
+//
+
+#include "pch.h"
+#include "framework.h"
+#include "mfc_0901_ex4.h"
+#include "ChildView.h"
+
+#ifdef _DEBUG
+#define new DEBUG_NEW
+#endif
+
+
+// CChildView
+
+CChildView::CChildView()
+{
+}
+
+CChildView::~CChildView()
+{
+}
+
+
+BEGIN_MESSAGE_MAP(CChildView, CWnd)
+	ON_WM_PAINT()
+END_MESSAGE_MAP()
+
+
+
+// CChildView 메시지 처리기
+
+BOOL CChildView::PreCreateWindow(CREATESTRUCT& cs) 
+{
+	if (!CWnd::PreCreateWindow(cs))
+		return FALSE;
+
+	cs.dwExStyle |= WS_EX_CLIENTEDGE;
+	cs.style &= ~WS_BORDER;
+	cs.lpszClass = AfxRegisterWndClass(CS_HREDRAW|CS_VREDRAW|CS_DBLCLKS, 
+		::LoadCursor(nullptr, IDC_ARROW), nullptr, nullptr); // NULL 배경 브러시
+
+	return TRUE;
+}
+
+void CChildView::OnPaint() 
+{
+	CPaintDC dc(this); // 그리기를 위한 디바이스 컨텍스트입니다.
+
+	//// 실습 4-12 브러시 사용하기
+	//// 솔리드 브러시
+	//CBrush brush1(RGB(255, 0, 0));
+	//dc.SelectObject(&brush1);
+	//dc.Rectangle(50, 50, 200, 200);
+
+	//// 해치 브러시
+	//CBrush brush2(HS_DIAGCROSS, RGB(255, 0, 0));
+	//dc.SelectObject(&brush2);
+	//dc.Ellipse(250, 50, 400, 200);
+
+	//// 패턴 브러시
+	//CBitmap bitmap;
+	//bitmap.LoadBitmap(IDB_BITMAP1);
+	//CBrush brush3(&bitmap);
+	//dc.SelectObject(&brush3);
+	//dc.RoundRect(450, 50, 600, 200, 50, 50);
+	
+	// 실습 4-13 내장 객체 사용하기
+	// 클라이언트 영역을 초록색 해치 브러시로 채운다
+	CRect rect;
+	GetClientRect(&rect);
+	CBrush brush(HS_CROSS, RGB(0, 255, 0));
+	dc.SelectObject(&brush);
+	dc.Rectangle(&rect);
+
+	// 경계선이 검은색이고 내부가 비어 있는 타원을 그린다.
+	dc.SelectStockObject(BLACK_PEN);
+	dc.SelectStockObject(NULL_BRUSH);
+	dc.Ellipse(100, 50, 200, 200);
+
+	// 경계선이 없고 내부가 밝은 회색으로 채워진 다각형을 그린다.
+	dc.SelectStockObject(NULL_PEN);
+	dc.SelectStockObject(LTGRAY_BRUSH);
+	POINT points[] = { {250,50}, {450,150}, {300,200}, {250,150} };
+	dc.Polygon(points, 4);
+
+	// TODO: 여기에 메시지 처리기 코드를 추가합니다.
+	
+	// 그리기 메시지에 대해서는 CWnd::OnPaint()를 호출하지 마십시오.
+}
+
